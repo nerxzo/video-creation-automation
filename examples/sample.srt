@@ -1,0 +1,11 @@
+1
+00:00:00,300 --> 00:00:02,400
+Every word lands right on time.
+
+2
+00:00:02,700 --> 00:00:05,200
+No editing app, no manual keyframes.
+
+3
+00:00:05,500 --> 00:00:07,600
+Just one command!
