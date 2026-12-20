@@ -1,0 +1,24 @@
+{
+  "name": "wordpop-captions",
+  "version": "0.1.0",
+  "description": "Turn SRT, WebVTT or speech-to-text JSON into animated word-by-word captions for vertical video",
+  "keywords": ["captions", "subtitles", "srt", "vtt", "ass", "whisper", "ffmpeg", "shorts", "reels", "tiktok"],
+  "license": "MIT",
+  "author": "nerxzo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nerxzo/video-creation-automation.git"
+  },
+  "type": "module",
+  "exports": "./src/index.js",
+  "bin": {
+    "wordpop-captions": "src/cli.js"
+  },
+  "files": ["src"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
